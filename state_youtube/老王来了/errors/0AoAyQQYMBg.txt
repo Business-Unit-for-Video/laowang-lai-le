@@ -1,0 +1,6 @@
+video_id: 0AoAyQQYMBg
+title: 老王讲历史：给远亲王的一封密折｜王的快乐你不懂：庆亲王开创书画曲艺合欢宗｜成为老王来了的会员
+url: https://www.youtube.com/watch?v=0AoAyQQYMBg
+tab: streams
+time: 2026-12-01 06:58:01
+error: CalledProcessError(1, ['yt-dlp', '--remote-components', 'ejs:github', '--extractor-args', 'youtube:player_client=android;formats=missing_pot', '--no-playlist', '-f', 'ba/bestaudio/best', '-x', '--audio-format', 'mp3', '--audio-quality', '7', '-o', 'tmp_audio/老王来了/0AoAyQQYMBg.%(ext)s', 'https://www.youtube.com/watch?v=0AoAyQQYMBg'])
