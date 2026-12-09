@@ -1,15 +1,15 @@
 {
   "status": "error",
-  "note": "CalledProcessError(1, ['yt-dlp', '--remote-components', 'ejs:github', '--extractor-args', 'youtube:player_client=android;formats=missing_pot', '--no-playlist', '-f', 'ba/bestaudio/best', '-x', '--audio-format', 'mp3', '--audio-quality', '7', '-o', 'tmp_audio/老王来了/t5O_TMZRJFk.%(ext)s', 'https://www.youtube.com/watch?v=t5O_TMZRJFk'])",
+  "note": "CalledProcessError(1, ['yt-dlp', '--remote-components', 'ejs:github', '--extractor-args', 'youtube:player_client=android;formats=missing_pot', '--no-playlist', '-f', 'ba/bestaudio/best', '-x', '--audio-format', 'mp3', '--audio-quality', '7', '-o', 'tmp_audio/老王来了/ODZnfsvxwY8.%(ext)s', 'https://www.youtube.com/watch?v=ODZnfsvxwY8'])",
   "destination": "老王来了",
   "channel_url": "https://www.youtube.com/@dlw2023",
   "include_members": false,
   "queue_total": 1063,
-  "queue_index": 1,
-  "updated_at": 1796785559,
-  "updated_at_readable": "2026-12-09 03:05:59",
-  "current_video_id": "t5O_TMZRJFk",
-  "current_title": "拿幸歌｜感谢教友｜成为老王来了的会员",
-  "current_url": "https://www.youtube.com/watch?v=t5O_TMZRJFk",
+  "queue_index": 2,
+  "updated_at": 1796790632,
+  "updated_at_readable": "2026-12-09 04:30:32",
+  "current_video_id": "ODZnfsvxwY8",
+  "current_title": "感谢教友们的无私奉献！具体情况请与大镖客联系！",
+  "current_url": "https://www.youtube.com/watch?v=ODZnfsvxwY8",
   "current_tab": "videos"
 }
