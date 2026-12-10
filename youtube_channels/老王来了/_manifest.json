@@ -2,8 +2,15 @@
   "destination": "老王来了",
   "channel_url": "https://www.youtube.com/@dlw2023",
   "include_members": false,
-  "generated_at": "2026-12-10 01:26:21",
+  "generated_at": "2026-12-10 02:06:30",
   "items": [
+    {
+      "id": "3pxYA22ETLg",
+      "title": "The Ultimate Playboy of the Republican-Era Literary World",
+      "url": "https://www.youtube.com/watch?v=3pxYA22ETLg",
+      "tab": "videos",
+      "duration": null
+    },
     {
       "id": "t5O_TMZRJFk",
       "title": "拿幸歌｜感谢教友｜成为老王来了的会员",
@@ -66,13 +73,6 @@
       "url": "https://www.youtube.com/watch?v=cr_T6UaAeoA",
       "tab": "videos",
       "duration": 8397
-    },
-    {
-      "id": "3pxYA22ETLg",
-      "title": "The Ultimate Playboy of the Republican-Era Literary World",
-      "url": "https://www.youtube.com/watch?v=3pxYA22ETLg",
-      "tab": "videos",
-      "duration": null
     },
     {
       "id": "xocjtjOug4U",

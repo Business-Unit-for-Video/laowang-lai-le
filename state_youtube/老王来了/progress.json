@@ -1,15 +1,15 @@
 {
-  "status": "done_one",
-  "note": "one video processed, more pending",
+  "status": "finished_with_errors",
+  "note": "CalledProcessError(1, ['yt-dlp', '--remote-components', 'ejs:github', '--extractor-args', 'youtube:player_client=android;formats=missing_pot', '--no-playlist', '-f', 'ba/bestaudio/best', '-x', '--audio-format', 'mp3', '--audio-quality', '7', '-o', 'tmp_audio/老王来了/iSix6ZvFTlg.%(ext)s', 'https://www.youtube.com/watch?v=iSix6ZvFTlg'])",
   "destination": "老王来了",
   "channel_url": "https://www.youtube.com/@dlw2023",
   "include_members": false,
   "queue_total": 1065,
-  "queue_index": 390,
-  "updated_at": 1796868310,
-  "updated_at_readable": "2026-12-10 02:05:10",
-  "current_video_id": "ahFVzT00MUU",
-  "current_title": "Long Night, Big Headlines: Jensen Huang Grilled by the Senate, Trump Blasts Congress, NVIDIA’s Re...",
-  "current_url": "https://www.youtube.com/watch?v=ahFVzT00MUU",
+  "queue_index": 391,
+  "updated_at": 1796868408,
+  "updated_at_readable": "2026-12-10 02:06:48",
+  "current_video_id": "iSix6ZvFTlg",
+  "current_title": "VIP直播美股深度投资报告系列｜SpaceX太空AI数据中心：下一场万亿美元算力革命？",
+  "current_url": "https://www.youtube.com/watch?v=iSix6ZvFTlg",
   "current_tab": "streams"
 }
