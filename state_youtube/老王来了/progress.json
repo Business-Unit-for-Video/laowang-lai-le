@@ -1,15 +1,15 @@
 {
-  "status": "error",
-  "note": "CalledProcessError(1, ['yt-dlp', '--remote-components', 'ejs:github', '--extractor-args', 'youtube:player_client=android;formats=missing_pot', '--no-playlist', '-f', 'ba/bestaudio/best', '-x', '--audio-format', 'mp3', '--audio-quality', '7', '-o', 'tmp_audio/老王来了/3pxYA22ETLg.%(ext)s', 'https://www.youtube.com/watch?v=3pxYA22ETLg'])",
+  "status": "done_one",
+  "note": "one video processed, more pending",
   "destination": "老王来了",
   "channel_url": "https://www.youtube.com/@dlw2023",
   "include_members": false,
-  "queue_total": 1064,
-  "queue_index": 10,
-  "updated_at": 1796859034,
-  "updated_at_readable": "2026-12-09 23:30:34",
-  "current_video_id": "3pxYA22ETLg",
-  "current_title": "The Ultimate Playboy of the Republican-Era Literary World",
-  "current_url": "https://www.youtube.com/watch?v=3pxYA22ETLg",
-  "current_tab": "videos"
+  "queue_total": 1063,
+  "queue_index": 387,
+  "updated_at": 1796862417,
+  "updated_at_readable": "2026-12-10 00:26:57",
+  "current_video_id": "4Mv2G0grUx0",
+  "current_title": "台湾同行对黄仁勋案的逻辑推演：黄仁勋很可能二次辞职｜百刀会官方代充小助理招募启事｜关于做爱小技巧的收获｜19岁底层费拉感谢信之您改了我的命！",
+  "current_url": "https://www.youtube.com/watch?v=4Mv2G0grUx0",
+  "current_tab": "streams"
 }
