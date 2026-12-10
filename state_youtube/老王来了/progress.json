@@ -1,15 +1,15 @@
 {
-  "status": "error",
-  "note": "CalledProcessError(1, ['yt-dlp', '--remote-components', 'ejs:github', '--extractor-args', 'youtube:player_client=android;formats=missing_pot', '--no-playlist', '-f', 'ba/bestaudio/best', '-x', '--audio-format', 'mp3', '--audio-quality', '7', '-o', 'tmp_audio/老王来了/blO2fGjj7Jo.%(ext)s', 'https://www.youtube.com/watch?v=blO2fGjj7Jo'])",
+  "status": "done_one",
+  "note": "one video processed, more pending",
   "destination": "老王来了",
   "channel_url": "https://www.youtube.com/@dlw2023",
   "include_members": false,
   "queue_total": 1065,
-  "queue_index": 386,
-  "updated_at": 1796862514,
-  "updated_at_readable": "2026-12-10 00:28:34",
-  "current_video_id": "blO2fGjj7Jo",
-  "current_title": "VIP金融大讲堂：同样的危机，不同的雷曼，2008与2028｜2026年度财富回顾｜2027年AI产业链的六层妖塔与2028年金融危机应对",
-  "current_url": "https://www.youtube.com/watch?v=blO2fGjj7Jo",
+  "queue_index": 389,
+  "updated_at": 1796865894,
+  "updated_at_readable": "2026-12-10 01:24:54",
+  "current_video_id": "HFe596ZtBBE",
+  "current_title": "台湾同行对黄仁勋案的逻辑推演｜一个绝望女人的投稿｜两性问题求大佬王读信｜关于做爱小技巧的收获｜19岁底层费拉感谢信之您改了我的命！",
+  "current_url": "https://www.youtube.com/watch?v=HFe596ZtBBE",
   "current_tab": "streams"
 }
