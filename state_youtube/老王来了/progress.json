@@ -1,15 +1,11 @@
 {
   "status": "finished",
-  "note": "one video processed, no more pending",
+  "note": "all items completed",
   "destination": "老王来了",
   "channel_url": "https://www.youtube.com/@dlw2023",
   "include_members": false,
   "queue_total": 1066,
-  "queue_index": 386,
-  "updated_at": 1796978506,
-  "updated_at_readable": "2026-12-11 08:41:46",
-  "current_video_id": "NBHfoo1O7H0",
-  "current_title": "大爆料：屋顶上的韩国人行程泡汤记｜全美1212梁师傅头七集会老王亲历重大失败｜屋顶上的韩国人希望華裔聽到的觀點｜我们欠Tony Moon一句对不起｜成为老王来了的会员",
-  "current_url": "https://www.youtube.com/watch?v=NBHfoo1O7H0",
-  "current_tab": "streams"
+  "queue_index": 1066,
+  "updated_at": 1797039250,
+  "updated_at_readable": "2026-12-12 01:34:10"
 }
