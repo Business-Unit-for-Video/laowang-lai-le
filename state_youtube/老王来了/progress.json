@@ -1,15 +1,11 @@
 {
   "status": "finished",
-  "note": "one video processed, no more pending",
+  "note": "all items completed",
   "destination": "老王来了",
   "channel_url": "https://www.youtube.com/@dlw2023",
   "include_members": false,
   "queue_total": 1066,
-  "queue_index": 385,
-  "updated_at": 1797170066,
-  "updated_at_readable": "2026-12-13 13:54:26",
-  "current_video_id": "7TOJkuP5NwU",
-  "current_title": "点评今天美加各地纪念梁师傅大集会｜屋顶上的中国人和下水道里的中国人｜岂曰无衣与子同袍修我戈矛与子同仇",
-  "current_url": "https://www.youtube.com/watch?v=7TOJkuP5NwU",
-  "current_tab": "streams"
+  "queue_index": 1066,
+  "updated_at": 1797229802,
+  "updated_at_readable": "2026-12-14 06:30:02"
 }
