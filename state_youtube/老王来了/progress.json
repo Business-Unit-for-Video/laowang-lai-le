@@ -1,15 +1,15 @@
 {
-  "status": "error",
-  "note": "CalledProcessError(1, ['yt-dlp', '--remote-components', 'ejs:github', '--extractor-args', 'youtube:player_client=android;formats=missing_pot', '--no-playlist', '-f', 'ba/bestaudio/best', '-x', '--audio-format', 'mp3', '--audio-quality', '7', '-o', 'tmp_audio/老王来了/S9gsytJq_mc.%(ext)s', 'https://www.youtube.com/watch?v=S9gsytJq_mc'])",
+  "status": "finished_with_errors",
+  "note": "CalledProcessError(1, ['yt-dlp', '--remote-components', 'ejs:github', '--extractor-args', 'youtube:player_client=android;formats=missing_pot', '--no-playlist', '-f', 'ba/bestaudio/best', '-x', '--audio-format', 'mp3', '--audio-quality', '7', '-o', 'tmp_audio/老王来了/-ISVoQK5xYE.%(ext)s', 'https://www.youtube.com/watch?v=-ISVoQK5xYE'])",
   "destination": "老王来了",
   "channel_url": "https://www.youtube.com/@dlw2023",
   "include_members": false,
   "queue_total": 1068,
-  "queue_index": 385,
-  "updated_at": 1797311723,
-  "updated_at_readable": "2026-12-15 05:15:23",
-  "current_video_id": "S9gsytJq_mc",
-  "current_title": "10封来信，10种人生：婚姻、亲情、欲望、奇遇",
-  "current_url": "https://www.youtube.com/watch?v=S9gsytJq_mc",
+  "queue_index": 386,
+  "updated_at": 1797311843,
+  "updated_at_readable": "2026-12-15 05:17:23",
+  "current_video_id": "-ISVoQK5xYE",
+  "current_title": "重大新闻：2026年12月12日列治文JACKY LIANG悼念集会发生流血冲突！｜华人何时才能学会不内斗？",
+  "current_url": "https://www.youtube.com/watch?v=-ISVoQK5xYE",
   "current_tab": "streams"
 }
